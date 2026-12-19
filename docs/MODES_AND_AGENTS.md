@@ -269,7 +269,7 @@ guide says what each one means.
 | Can ask other agents, run_command | yes | yes | yes | yes | no |
 | Can be the reviewer (asked with ask_agent) | yes | yes | yes | yes | no: it has no model to read a turn |
 | Turned off by AgentBus | its own subagents and agent messaging: it asks with `ask_agent` | its own subagents, ChatGPT apps and plugins | its own subagents | nothing: it cannot turn off its own subagents | none |
-| Known limits | its Chrome browser does not run, since it needs the tool's own sign-in | runs read-only in a folder that holds AgentBus's own data folder, and cannot use run_command there | gets no instructions, only AgentBus's tools; with its own limits on, it runs without edits below a git repository's root, since OpenCode would edit the whole repository | gets no instructions, only AgentBus's tools; it cannot turn off its own subagents | runs one command line; an agent starts one with run_command, you with a "!" line |
+| Known limits | its Chrome browser does not run, since it needs the tool's own sign-in | runs read-only in a folder that holds AgentBus's own data folder, and cannot use run_command there | gets no instructions, only AgentBus's tools; with its own limits on, it runs without edits below a git repository's root, since OpenCode would edit the whole repository | gets no instructions, only AgentBus's tools; it cannot turn off its own subagents; a prompt over 190,000 bytes, with any earlier turns AgentBus adds, is refused | runs one command line; an agent starts one with run_command, you with a "!" line |
 
 ## Logins and keys
 
